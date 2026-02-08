@@ -1,9 +1,8 @@
 - 👋 Hi, I’m @Kartik
-- 👀 I’m interested in full stack development 
-- 🌱 I’m currently a fresher at dronacharya 
-- 📫 How to reach me: Koundal.k29@gmail.com 
+- 👀 I’m interested in Native android app development 
+- 🌱 I’m currently a student at dronacharya college of engineering
+- 📫 How to reach me: LinkedIN
 - 😄 Pronouns: he/him
-- ⚡ Fun fact: i am batman
 
 <!---
 Kartikk-git/Kartikk-git is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
