@@ -21,18 +21,18 @@
       animation: fillLang 20s cubic-bezier(0.22, 1, 0.36, 1) infinite both;
     }
     @keyframes fillLang {
-      0%, 2% { opacity: 0; transform: scale(0.3); }
-      6%, 78% { opacity: 1; transform: scale(1); }
-      85%, 100% { opacity: 0; transform: scale(0.35); }
+      0%, 1% { opacity: 0; transform: scale(0.3); }
+      3.5%, 86% { opacity: 1; transform: scale(1); }
+      91%, 100% { opacity: 0; transform: scale(0.35); }
     }
     .lang-leg {
       opacity: 1;
       animation: fadeLeg 20s ease-out infinite both;
     }
     @keyframes fadeLeg {
-      0%, 2% { opacity: 0; transform: translateX(8px); }
-      8%, 78% { opacity: 1; transform: translateX(0); }
-      85%, 100% { opacity: 0; }
+      0%, 1% { opacity: 0; transform: translateX(8px); }
+      5%, 86% { opacity: 1; transform: translateX(0); }
+      91%, 100% { opacity: 0; }
     }
   
   ]]></style>
