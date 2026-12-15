@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="220" viewBox="0 0 630 220" role="img" aria-label="Student Organizer v2 — Kotlin">
+  <title>Student Organizer v2 — Kotlin</title>
+  <style><![CDATA[
+    
+    @font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:400;src:url('data:font/woff2;base64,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') format('woff2');}@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:700;src:url('data:font/woff2;base64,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') format('woff2');}
+    text { font-family: 'JetBrains Mono', monospace; }
+    .mono { font-family: 'JetBrains Mono', monospace; }
+    @media (prefers-reduced-motion: reduce) {
+      * {
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+  
+    
+    .pr-sq {
+      opacity: 1;
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: prPop 12s cubic-bezier(0.22, 1, 0.36, 1) infinite both;
+    }
+    @keyframes prPop {
+      0%, 2% { opacity: 0; transform: scale(0.35); }
+      7%, 78% { opacity: 1; transform: scale(1); }
+      85%, 100% { opacity: 0; transform: scale(0.35); }
+    }
+    .pr-tag {
+      opacity: 1;
+      animation: prFade 12s ease-out infinite both;
+    }
+    @keyframes prFade {
+      0%, 3% { opacity: 0; transform: translateY(4px); }
+      9%, 78% { opacity: 1; transform: translateY(0); }
+      85%, 100% { opacity: 0; }
+    }
+  
+  ]]></style>
+  <rect x="0.75" y="0.75" width="628.5" height="218.5" rx="16" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="1.5"/>
+  
+    <g>
+      <rect x="32" y="30" width="14" height="14" rx="3.5" fill="#E1141A"/>
+      <text x="56" y="43" font-size="17" font-weight="700" fill="#1E0B0C">Student Organizer v2</text>
+      <g><rect x="548" y="26" width="9" height="9" rx="2.5" fill="#F1E2DD"/><rect class="pr-sq" style="animation-delay:0.00s" x="548" y="26" width="9" height="9" rx="2.5" fill="#F7C6BF"/><rect x="561" y="26" width="9" height="9" rx="2.5" fill="#F1E2DD"/><rect class="pr-sq" style="animation-delay:0.08s" x="561" y="26" width="9" height="9" rx="2.5" fill="#F08A80"/><rect x="574" y="26" width="9" height="9" rx="2.5" fill="#F1E2DD"/><rect class="pr-sq" style="animation-delay:0.16s" x="574" y="26" width="9" height="9" rx="2.5" fill="#E1141A"/><rect x="587" y="26" width="9" height="9" rx="2.5" fill="#F1E2DD"/><rect class="pr-sq" style="animation-delay:0.24s" x="587" y="26" width="9" height="9" rx="2.5" fill="#9A0B10"/><rect x="548" y="39" width="9" height="9" rx="2.5" fill="#F1E2DD"/><rect class="pr-sq" style="animation-delay:0.08s" x="548" y="39" width="9" height="9" rx="2.5" fill="#F08A80"/><rect x="561" y="39" width="9" height="9" rx="2.5" fill="#F1E2DD"/><rect class="pr-sq" style="animation-delay:0.16s" x="561" y="39" width="9" height="9" rx="2.5" fill="#E1141A"/><rect x="574" y="39" width="9" height="9" rx="2.5" fill="#F1E2DD"/><rect class="pr-sq" style="animation-delay:0.24s" x="574" y="39" width="9" height="9" rx="2.5" fill="#9A0B10"/><rect x="587" y="39" width="9" height="9" rx="2.5" fill="#F1E2DD"/><rect class="pr-sq" style="animation-delay:0.32s" x="587" y="39" width="9" height="9" rx="2.5" fill="#F7C6BF"/></g>
+      <text x="32" y="88" font-size="13.5" font-weight="400" fill="#7A5E5A">A Compose-first Android student productivity app for</text><text x="32" y="110" font-size="13.5" font-weight="400" fill="#7A5E5A">managing courses, tasks, notes, calendars and attendance</text>
+      <circle cx="38" cy="181" r="5.5" fill="#9A0B10"/>
+      <text x="51" y="185" font-size="13" font-weight="700" fill="#1E0B0C">Kotlin</text>
+      
+        <g class="pr-tag" style="animation-delay:0.20s">
+          <rect x="165" y="169" width="70" height="24" rx="6" fill="#F1E2DD" stroke="#EAD3CC" stroke-width="1"/>
+          <text x="200" y="185" text-anchor="middle" font-size="11.5" font-weight="400" fill="#1E0B0C">Android</text>
+        </g>
+      
+        <g class="pr-tag" style="animation-delay:0.30s">
+          <rect x="243" y="169" width="128" height="24" rx="6" fill="#F1E2DD" stroke="#EAD3CC" stroke-width="1"/>
+          <text x="307" y="185" text-anchor="middle" font-size="11.5" font-weight="400" fill="#1E0B0C">Jetpack Compose</text>
+        </g>
+      
+        <g class="pr-tag" style="animation-delay:0.40s">
+          <rect x="379" y="169" width="49" height="24" rx="6" fill="#F1E2DD" stroke="#EAD3CC" stroke-width="1"/>
+          <text x="403.5" y="185" text-anchor="middle" font-size="11.5" font-weight="400" fill="#1E0B0C">Room</text>
+        </g>
+      
+    </g>
+  
+</svg>

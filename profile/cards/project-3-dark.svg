@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="220" viewBox="0 0 630 220" role="img" aria-label="Hospital Management — HTML">
+  <title>Hospital Management — HTML</title>
+  <style><![CDATA[
+    
+    @font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:400;src:url('data:font/woff2;base64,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') format('woff2');}@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:700;src:url('data:font/woff2;base64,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') format('woff2');}
+    text { font-family: 'JetBrains Mono', monospace; }
+    .mono { font-family: 'JetBrains Mono', monospace; }
+    @media (prefers-reduced-motion: reduce) {
+      * {
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+  
+    
+    .pr-sq {
+      opacity: 1;
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: prPop 12s cubic-bezier(0.22, 1, 0.36, 1) infinite both;
+    }
+    @keyframes prPop {
+      0%, 2% { opacity: 0; transform: scale(0.35); }
+      7%, 78% { opacity: 1; transform: scale(1); }
+      85%, 100% { opacity: 0; transform: scale(0.35); }
+    }
+    .pr-tag {
+      opacity: 1;
+      animation: prFade 12s ease-out infinite both;
+    }
+    @keyframes prFade {
+      0%, 3% { opacity: 0; transform: translateY(4px); }
+      9%, 78% { opacity: 1; transform: translateY(0); }
+      85%, 100% { opacity: 0; }
+    }
+  
+  ]]></style>
+  <rect x="0.75" y="0.75" width="628.5" height="218.5" rx="16" fill="#140A0B" stroke="#2E1A1C" stroke-width="1.5"/>
+  
+    <g>
+      <rect x="32" y="30" width="14" height="14" rx="3.5" fill="#E1141A"/>
+      <text x="56" y="43" font-size="17" font-weight="700" fill="#FBF3EC">Hospital Management</text>
+      <g><rect x="548" y="26" width="9" height="9" rx="2.5" fill="#24100F"/><rect class="pr-sq" style="animation-delay:0.24s" x="548" y="26" width="9" height="9" rx="2.5" fill="#E1141A"/><rect x="561" y="26" width="9" height="9" rx="2.5" fill="#24100F"/><rect class="pr-sq" style="animation-delay:0.32s" x="561" y="26" width="9" height="9" rx="2.5" fill="#FF5A5E"/><rect x="574" y="26" width="9" height="9" rx="2.5" fill="#24100F"/><rect class="pr-sq" style="animation-delay:0.40s" x="574" y="26" width="9" height="9" rx="2.5" fill="#5A0D12"/><rect x="587" y="26" width="9" height="9" rx="2.5" fill="#24100F"/><rect class="pr-sq" style="animation-delay:0.48s" x="587" y="26" width="9" height="9" rx="2.5" fill="#9A1218"/><rect x="548" y="39" width="9" height="9" rx="2.5" fill="#24100F"/><rect class="pr-sq" style="animation-delay:0.32s" x="548" y="39" width="9" height="9" rx="2.5" fill="#FF5A5E"/><rect x="561" y="39" width="9" height="9" rx="2.5" fill="#24100F"/><rect class="pr-sq" style="animation-delay:0.40s" x="561" y="39" width="9" height="9" rx="2.5" fill="#5A0D12"/><rect x="574" y="39" width="9" height="9" rx="2.5" fill="#24100F"/><rect class="pr-sq" style="animation-delay:0.48s" x="574" y="39" width="9" height="9" rx="2.5" fill="#9A1218"/><rect x="587" y="39" width="9" height="9" rx="2.5" fill="#24100F"/><rect class="pr-sq" style="animation-delay:0.56s" x="587" y="39" width="9" height="9" rx="2.5" fill="#E1141A"/></g>
+      <text x="32" y="88" font-size="13.5" font-weight="400" fill="#A98F8B">A hospital management website built to present</text><text x="32" y="110" font-size="13.5" font-weight="400" fill="#A98F8B">hospital-related information and functionality</text>
+      <circle cx="38" cy="181" r="5.5" fill="#9A1218"/>
+      <text x="51" y="185" font-size="13" font-weight="700" fill="#FBF3EC">HTML</text>
+      
+        <g class="pr-tag" style="animation-delay:0.20s">
+          <rect x="165" y="169" width="128" height="24" rx="6" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
+          <text x="229" y="185" text-anchor="middle" font-size="11.5" font-weight="400" fill="#FBF3EC">Web Development</text>
+        </g>
+      
+        <g class="pr-tag" style="animation-delay:0.30s">
+          <rect x="301" y="169" width="42" height="24" rx="6" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
+          <text x="322" y="185" text-anchor="middle" font-size="11.5" font-weight="400" fill="#FBF3EC">CSS</text>
+        </g>
+      
+        <g class="pr-tag" style="animation-delay:0.40s">
+          <rect x="351" y="169" width="92" height="24" rx="6" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
+          <text x="397" y="185" text-anchor="middle" font-size="11.5" font-weight="400" fill="#FBF3EC">JavaScript</text>
+        </g>
+      
+    </g>
+  
+</svg>

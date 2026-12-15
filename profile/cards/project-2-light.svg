@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="220" viewBox="0 0 630 220" role="img" aria-label="Chef&#39;s Hotel — HTML">
+  <title>Chef&#39;s Hotel — HTML</title>
+  <style><![CDATA[
+    
+    @font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:400;src:url('data:font/woff2;base64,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') format('woff2');}@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:700;src:url('data:font/woff2;base64,d09GMgABAAAAAATIABAAAAAACUAAAARuAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhwbHhwoBmA/U1RBVEwAgQQRCAqHDIVXCyAAATYCJAMgBCAFhCYHIAwHG1cHyC4GcjKaXuIlIqK32kMUtmn7az8Xpy4evl/zPffthnbzuci2qqkHQgnAiW15PBkBKCyQKsuyq21+yNN/KZR9qfCkanIGML9L2lQpksGnz5uMk8TT+h/AH3a15ud/YdnAMdVFAs46hGY8iiqMpEiqBppRJHbQfEDj6YAmetcPupscqLcXEWgCkiRUhYamECiMI4fMW1BSAyI5dIFAYYYQnIl3J+7HGQ+MhSXd8rQpnYIK6XLhBZay8bGDITJBosHnDVOXzAFwzyRMNvr/LuboiJoEyN0XD0CakR5jEr4Q6hKGAcC0Fzq1y84gwJ7juAsZJwzDkwkp+gECCaKanoO0CaS/ICHDMFzBJrLDwCjXcdVNEipHgVI1SHYuNKaLQWAJlAAEvlf3r/fOOOGo/dZbZ7WVlhV8rhBd+kiwZkKxZYwFsQuAHBBBs2SeaVJTML4uLSaPHDexN3pIgF++fx/JOg8eoFfu3YOic1ty+Sak9i30yh2kbN+9i1bKVGZlXmQFAFSMPXDW+tvrhy/dOLG+zxGdBz6ZqkHSdPueEkYEHU+PIt8TFi5NhzmuyFBiaUaOV9gI4CpL7kBLrcg2SvuHrSsTO1t8kIrsKaqevYRzUT15+3SRgwUs5f3duvl3EGFqv5lCK9Hlx8uos9E506qbKyBAtHetZMWJorh8TPvJrNptAuKW9Fze111GeTmijc6wdQOCWjdTjO02JXZkp+cktufTsXzSlNSeM2QijEbWmGHsYlNJ41BWEk6aoPTDYPCl4EESzLqUBTb4bNLCQOKHRdiHDY/k8kcLcj4sesy+MfDZGltQs/EGf2dDnpisM5Xu1hv4Q55lRo+fJSGqge0yJ3ZkzctiAuvC8sjaw63Vocl9CRGpzv4x2NmaSbnKpBaLZTBpymvEi56lvqXVBe215es9a6ZfnlZ5x3en5x4PPsTZPUWeW1acV9nhbKYGWwzm2Jh8UwOMtCoioyvMR/cdiQ5TapVbfBBZx3Z+DjMnO7GDVBIImTUXQBhchs5/OMdMGOJZ8xxTF0ytZ2wPNWGqwRk/QqJi7qgUI5vmilub9YuLSm01REiLu5KbeyF4py4k0qOUS2sxMd7Tsqy4wtXgAPvKhvrS8Yt9i1deXHnHd2e8ybjEB/81b6y6tAq9ASCQWvn3F88/tY9L/VfnZt/h4+0tK+Dj45u/p1Kl5uyzUJVA8AMY0qYJxAc6QPi/LtImTQqUskkUA2NRSgaTI9JnINDnlrr7qlvXyySULstE3sBz3ypCGOcSIal7Tsi0zCLkZuggVIyB4aum0TIETSMIVXXPCX2air9RPwnWoLnhPAoxcC4Uq3oEio0dowiBkc0PR/EIKEXzoEXLRnPpVIfgF0CheagZxDCIF2/0agRT5y91pChigqTyC6W2/ONzc9C8evm/ElEziIsEhbKmAyAqeeAxFfxoDgQrhloWFsOO5l9kCnOkACu9uEeyWLFsKJMfwpophhXNLda2G/tFTzgun79uDECIfRzdl18D') format('woff2');}
+    text { font-family: 'JetBrains Mono', monospace; }
+    .mono { font-family: 'JetBrains Mono', monospace; }
+    @media (prefers-reduced-motion: reduce) {
+      * {
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+  
+    
+    .pr-sq {
+      opacity: 1;
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: prPop 12s cubic-bezier(0.22, 1, 0.36, 1) infinite both;
+    }
+    @keyframes prPop {
+      0%, 2% { opacity: 0; transform: scale(0.35); }
+      7%, 78% { opacity: 1; transform: scale(1); }
+      85%, 100% { opacity: 0; transform: scale(0.35); }
+    }
+    .pr-tag {
+      opacity: 1;
+      animation: prFade 12s ease-out infinite both;
+    }
+    @keyframes prFade {
+      0%, 3% { opacity: 0; transform: translateY(4px); }
+      9%, 78% { opacity: 1; transform: translateY(0); }
+      85%, 100% { opacity: 0; }
+    }
+  
+  ]]></style>
+  <rect x="0.75" y="0.75" width="628.5" height="218.5" rx="16" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="1.5"/>
+  
+    <g>
+      <rect x="32" y="30" width="14" height="14" rx="3.5" fill="#E1141A"/>
+      <text x="56" y="43" font-size="17" font-weight="700" fill="#1E0B0C">Chef&#39;s Hotel</text>
+      <g><rect x="548" y="26" width="9" height="9" rx="2.5" fill="#F1E2DD"/><rect class="pr-sq" style="animation-delay:0.12s" x="548" y="26" width="9" height="9" rx="2.5" fill="#F08A80"/><rect x="561" y="26" width="9" height="9" rx="2.5" fill="#F1E2DD"/><rect class="pr-sq" style="animation-delay:0.20s" x="561" y="26" width="9" height="9" rx="2.5" fill="#E1141A"/><rect x="574" y="26" width="9" height="9" rx="2.5" fill="#F1E2DD"/><rect class="pr-sq" style="animation-delay:0.28s" x="574" y="26" width="9" height="9" rx="2.5" fill="#9A0B10"/><rect x="587" y="26" width="9" height="9" rx="2.5" fill="#F1E2DD"/><rect class="pr-sq" style="animation-delay:0.36s" x="587" y="26" width="9" height="9" rx="2.5" fill="#F7C6BF"/><rect x="548" y="39" width="9" height="9" rx="2.5" fill="#F1E2DD"/><rect class="pr-sq" style="animation-delay:0.20s" x="548" y="39" width="9" height="9" rx="2.5" fill="#E1141A"/><rect x="561" y="39" width="9" height="9" rx="2.5" fill="#F1E2DD"/><rect class="pr-sq" style="animation-delay:0.28s" x="561" y="39" width="9" height="9" rx="2.5" fill="#9A0B10"/><rect x="574" y="39" width="9" height="9" rx="2.5" fill="#F1E2DD"/><rect class="pr-sq" style="animation-delay:0.36s" x="574" y="39" width="9" height="9" rx="2.5" fill="#F7C6BF"/><rect x="587" y="39" width="9" height="9" rx="2.5" fill="#F1E2DD"/><rect class="pr-sq" style="animation-delay:0.44s" x="587" y="39" width="9" height="9" rx="2.5" fill="#F08A80"/></g>
+      <text x="32" y="88" font-size="13.5" font-weight="400" fill="#7A5E5A">A responsive hotel landing page featuring a homepage,</text><text x="32" y="110" font-size="13.5" font-weight="400" fill="#7A5E5A">food menu and booking section</text>
+      <circle cx="38" cy="181" r="5.5" fill="#F08A80"/>
+      <text x="51" y="185" font-size="13" font-weight="700" fill="#1E0B0C">HTML</text>
+      
+        <g class="pr-tag" style="animation-delay:0.20s">
+          <rect x="165" y="169" width="56" height="24" rx="6" fill="#F1E2DD" stroke="#EAD3CC" stroke-width="1"/>
+          <text x="193" y="185" text-anchor="middle" font-size="11.5" font-weight="400" fill="#1E0B0C">HTML5</text>
+        </g>
+      
+        <g class="pr-tag" style="animation-delay:0.30s">
+          <rect x="229" y="169" width="49" height="24" rx="6" fill="#F1E2DD" stroke="#EAD3CC" stroke-width="1"/>
+          <text x="253.5" y="185" text-anchor="middle" font-size="11.5" font-weight="400" fill="#1E0B0C">CSS3</text>
+        </g>
+      
+        <g class="pr-tag" style="animation-delay:0.40s">
+          <rect x="286" y="169" width="142" height="24" rx="6" fill="#F1E2DD" stroke="#EAD3CC" stroke-width="1"/>
+          <text x="357" y="185" text-anchor="middle" font-size="11.5" font-weight="400" fill="#1E0B0C">Responsive Design</text>
+        </g>
+      
+    </g>
+  
+</svg>

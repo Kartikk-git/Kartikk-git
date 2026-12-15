@@ -1,0 +1,20 @@
+{
+  "name": "kartikk-git-profile",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Animated square-grid SVG cards for Kartik Koundal's GitHub profile README",
+  "scripts": {
+    "fetch": "node profile/fetch.mjs",
+    "render": "node profile/render.mjs",
+    "validate": "node profile/validate.mjs",
+    "preview": "node profile/preview.mjs",
+    "build": "node profile/fetch.mjs && node profile/render.mjs && node profile/validate.mjs"
+  },
+  "dependencies": {
+    "@fontsource/jetbrains-mono": "5.3.1",
+    "sharp": "0.35.6",
+    "simple-icons": "16.41.0",
+    "subset-font": "2.10.0"
+  }
+}

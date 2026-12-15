@@ -1,0 +1,206 @@
+{
+  "github": {
+    "username": "Kartikk-git",
+    "displayName": "Kartik Koundal",
+    "headerName": "kartik"
+  },
+  "profile": {
+    "role": "Third-year B.Tech Computer Science student focused on native Android development and full-stack web development.",
+    "location": "New Delhi, India",
+    "photo": "image.png",
+    "photoCrop": {
+      "left": 72,
+      "top": 38,
+      "width": 344,
+      "height": 344
+    }
+  },
+  "about": [
+    {
+      "message": "building and improving Student Organizer",
+      "date": "2026-12"
+    },
+    {
+      "message": "learning Kotlin, Jetpack Compose and backend development",
+      "date": "2026-04"
+    },
+    {
+      "message": "shipped a new developer portfolio website",
+      "date": "2025-08"
+    },
+    {
+      "message": "started coding and building projects in 2024",
+      "date": "2024-02"
+    }
+  ],
+  "stack": [
+    {
+      "name": "Kotlin",
+      "icon": "kotlin"
+    },
+    {
+      "name": "Jetpack Compose",
+      "icon": "jetpackcompose"
+    },
+    {
+      "name": "Android",
+      "icon": "android"
+    },
+    {
+      "name": "Java",
+      "icon": "java"
+    },
+    {
+      "name": "C++",
+      "icon": "cplusplus"
+    },
+    {
+      "name": "Python",
+      "icon": "python"
+    },
+    {
+      "name": "Flask",
+      "icon": "flask"
+    },
+    {
+      "name": "HTML5",
+      "icon": "html5"
+    },
+    {
+      "name": "CSS3",
+      "icon": "css"
+    },
+    {
+      "name": "JavaScript",
+      "icon": "javascript"
+    },
+    {
+      "name": "TypeScript",
+      "icon": "typescript"
+    },
+    {
+      "name": "Next.js",
+      "icon": "nextdotjs"
+    },
+    {
+      "name": "React",
+      "icon": "react"
+    },
+    {
+      "name": "Tailwind CSS",
+      "icon": "tailwindcss"
+    },
+    {
+      "name": "Room",
+      "icon": "room"
+    },
+    {
+      "name": "Git",
+      "icon": "git"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Student Organizer v2",
+      "url": "https://github.com/Kartikk-git/Student-org-v2",
+      "description": "A Compose-first Android student productivity app for managing courses, tasks, notes, calendars and attendance",
+      "language": "Kotlin",
+      "tags": [
+        "Android",
+        "Jetpack Compose",
+        "Room"
+      ]
+    },
+    {
+      "name": "Chef's Hotel",
+      "url": "https://github.com/Kartikk-git/chef-s-hotel-project-2-codechef",
+      "description": "A responsive hotel landing page featuring a homepage, food menu and booking section",
+      "language": "HTML",
+      "tags": [
+        "HTML5",
+        "CSS3",
+        "Responsive Design"
+      ]
+    },
+    {
+      "name": "Hospital Management",
+      "url": "https://github.com/Kartikk-git/Hospital-management",
+      "description": "A hospital management website built to present hospital-related information and functionality",
+      "language": "HTML",
+      "tags": [
+        "Web Development",
+        "CSS",
+        "JavaScript"
+      ]
+    },
+    {
+      "name": "Personal Portfolio",
+      "url": "https://github.com/Kartikk-git/portfolio",
+      "description": "A terminal-inspired developer portfolio showcasing projects, skills and a live Android phone preview",
+      "language": "TypeScript",
+      "tags": [
+        "Next.js",
+        "React",
+        "Tailwind CSS"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "label": "Instagram",
+      "handle": "@kart1k_k",
+      "url": "https://www.instagram.com/kart1k_k/",
+      "icon": "instagram"
+    },
+    {
+      "label": "GitHub",
+      "handle": "@Kartikk-git",
+      "url": "https://github.com/Kartikk-git",
+      "icon": "github"
+    },
+    {
+      "label": "LinkedIn",
+      "handle": "Kartik Koundal",
+      "url": "https://www.linkedin.com/in/kartik-koundal-a41574323/",
+      "icon": "linkedin"
+    },
+    {
+      "label": "Email",
+      "handle": "koundal.k29@gmail.com",
+      "url": "mailto:koundal.k29@gmail.com",
+      "icon": "gmail"
+    }
+  ],
+  "layout": {
+    "fullWidth": 1280,
+    "halfWidth": 630
+  },
+  "palette": {
+    "light": {
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "secondaryText": "#7A5E5A",
+      "squares": [
+        "#F1E2DD",
+        "#F7C6BF",
+        "#F08A80",
+        "#E1141A",
+        "#9A0B10"
+      ]
+    },
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "secondaryText": "#A98F8B",
+      "squares": [
+        "#24100F",
+        "#5A0D12",
+        "#9A1218",
+        "#E1141A",
+        "#FF5A5E"
+      ]
+    }
+  }
+}
