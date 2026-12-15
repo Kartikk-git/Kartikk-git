@@ -16,32 +16,32 @@
     
     .ft-cmd {
       opacity: 1;
-      animation: ftCmd 11s ease-out infinite both;
+      animation: ftCmd 20s ease-out infinite both;
     }
     @keyframes ftCmd {
       0% { opacity: 0; transform: translateX(-6px); }
-      4%, 82% { opacity: 1; transform: translateX(0); }
-      90%, 100% { opacity: 0; }
+      2.5%, 86% { opacity: 1; transform: translateX(0); }
+      92%, 100% { opacity: 0; }
     }
     .ft-sq {
       opacity: 1;
       transform-box: fill-box;
       transform-origin: center;
-      animation: ftFill 11s cubic-bezier(0.22, 1, 0.36, 1) infinite both;
+      animation: ftFill 20s cubic-bezier(0.22, 1, 0.36, 1) infinite both;
     }
     @keyframes ftFill {
-      0%, 3% { opacity: 0; transform: scale(0.3); }
-      7%, 82% { opacity: 1; transform: scale(1); }
-      90%, 100% { opacity: 0; transform: scale(0.4); }
+      0%, 2% { opacity: 0; transform: scale(0.3); }
+      4.5%, 86% { opacity: 1; transform: scale(1); }
+      92%, 100% { opacity: 0; transform: scale(0.4); }
     }
     .ft-done {
       opacity: 1;
-      animation: ftDone 11s ease-out infinite both;
+      animation: ftDone 20s ease-out infinite both;
     }
     @keyframes ftDone {
-      0%, 24% { opacity: 0; transform: translateX(-6px); }
-      28%, 82% { opacity: 1; transform: translateX(0); }
-      90%, 100% { opacity: 0; }
+      0%, 14% { opacity: 0; transform: translateX(-6px); }
+      16.5%, 86% { opacity: 1; transform: translateX(0); }
+      92%, 100% { opacity: 0; }
     }
   
   ]]></style>

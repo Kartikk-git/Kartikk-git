@@ -18,21 +18,21 @@
       opacity: 1;
       transform-box: fill-box;
       transform-origin: center;
-      animation: prPop 12s cubic-bezier(0.22, 1, 0.36, 1) infinite both;
+      animation: prPop 20s cubic-bezier(0.22, 1, 0.36, 1) infinite both;
     }
     @keyframes prPop {
-      0%, 2% { opacity: 0; transform: scale(0.35); }
-      7%, 78% { opacity: 1; transform: scale(1); }
-      85%, 100% { opacity: 0; transform: scale(0.35); }
+      0%, 1% { opacity: 0; transform: scale(0.35); }
+      4%, 86% { opacity: 1; transform: scale(1); }
+      91%, 100% { opacity: 0; transform: scale(0.35); }
     }
     .pr-tag {
       opacity: 1;
-      animation: prFade 12s ease-out infinite both;
+      animation: prFade 20s ease-out infinite both;
     }
     @keyframes prFade {
-      0%, 3% { opacity: 0; transform: translateY(4px); }
-      9%, 78% { opacity: 1; transform: translateY(0); }
-      85%, 100% { opacity: 0; }
+      0%, 2% { opacity: 0; transform: translateY(4px); }
+      5.5%, 86% { opacity: 1; transform: translateY(0); }
+      91%, 100% { opacity: 0; }
     }
   
   ]]></style>

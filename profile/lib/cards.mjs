@@ -142,34 +142,34 @@ export async function renderHeaderCard({ config, portraitGrid, palette, mode }) 
       opacity: 1;
       transform-box: fill-box;
       transform-origin: center;
-      animation: popPortrait 12s cubic-bezier(0.22, 1, 0.36, 1) infinite both;
+      animation: popPortrait 20s cubic-bezier(0.22, 1, 0.36, 1) infinite both;
     }
     @keyframes popPortrait {
-      0%, 2% { opacity: 0; transform: scale(0.35); }
-      7%, 78% { opacity: 1; transform: scale(1); }
-      85%, 100% { opacity: 0; transform: scale(0.45); }
+      0%, 1% { opacity: 0; transform: scale(0.35); }
+      4%, 86% { opacity: 1; transform: scale(1); }
+      91%, 100% { opacity: 0; transform: scale(0.45); }
     }
     .n-lit {
       opacity: 1;
       transform-box: fill-box;
       transform-origin: center;
-      animation: lightName 12s cubic-bezier(0.22, 1, 0.36, 1) infinite both;
+      animation: lightName 20s cubic-bezier(0.22, 1, 0.36, 1) infinite both;
     }
     @keyframes lightName {
-      0%, 7% { opacity: 0; transform: scale(0.5); }
-      12%, 78% { opacity: 1; transform: scale(1); }
-      85%, 100% { opacity: 0; transform: scale(0.6); }
+      0%, 4% { opacity: 0; transform: scale(0.5); }
+      7%, 86% { opacity: 1; transform: scale(1); }
+      91%, 100% { opacity: 0; transform: scale(0.6); }
     }
     .n-sheen {
       opacity: 0;
-      animation: sweepLight 12s ease-in-out infinite both;
+      animation: sweepLight 20s ease-in-out infinite both;
     }
     @keyframes sweepLight {
-      0%, 23% { opacity: 0; }
-      27% { opacity: 0.65; }
-      33%, 52% { opacity: 0; }
-      56% { opacity: 0.45; }
-      62%, 100% { opacity: 0; }
+      0%, 15% { opacity: 0; }
+      18% { opacity: 0.65; }
+      22%, 48% { opacity: 0; }
+      51% { opacity: 0.45; }
+      55%, 100% { opacity: 0; }
     }
   `;
 
@@ -238,21 +238,21 @@ export async function renderAboutCard({ config, palette }) {
 
   const css = `
     .branch-line {
-      animation: drawBranch 12s ease-in-out infinite both;
+      animation: drawBranch 20s ease-in-out infinite both;
     }
     @keyframes drawBranch {
-      0%, 2% { stroke-dashoffset: ${lineLen}; opacity: 0.3; }
-      18%, 80% { stroke-dashoffset: 0; opacity: 1; }
-      88%, 100% { stroke-dashoffset: ${lineLen}; opacity: 0.2; }
+      0%, 1% { stroke-dashoffset: ${lineLen}; opacity: 0.3; }
+      11%, 86% { stroke-dashoffset: 0; opacity: 1; }
+      92%, 100% { stroke-dashoffset: ${lineLen}; opacity: 0.2; }
     }
     .commit-row {
       opacity: 1;
-      animation: fadeCommit 12s cubic-bezier(0.22, 1, 0.36, 1) infinite both;
+      animation: fadeCommit 20s cubic-bezier(0.22, 1, 0.36, 1) infinite both;
     }
     @keyframes fadeCommit {
-      0%, 3% { opacity: 0; transform: translateX(-10px); }
-      10%, 76% { opacity: 1; transform: translateX(0); }
-      84%, 100% { opacity: 0; transform: translateX(-6px); }
+      0%, 2% { opacity: 0; transform: translateX(-10px); }
+      6%, 86% { opacity: 1; transform: translateX(0); }
+      92%, 100% { opacity: 0; transform: translateX(-6px); }
     }
   `;
 
@@ -338,12 +338,12 @@ export async function renderStackCard({ config, palette }) {
       opacity: 1;
       transform-box: fill-box;
       transform-origin: center;
-      animation: flipTile 12s cubic-bezier(0.22, 1, 0.36, 1) infinite both;
+      animation: flipTile 20s cubic-bezier(0.22, 1, 0.36, 1) infinite both;
     }
     @keyframes flipTile {
-      0%, 2% { opacity: 0; transform: scaleX(0.05); }
-      7%, 78% { opacity: 1; transform: scaleX(1); }
-      85%, 100% { opacity: 0; transform: scaleX(0.05); }
+      0%, 1% { opacity: 0; transform: scaleX(0.05); }
+      4%, 86% { opacity: 1; transform: scaleX(1); }
+      91%, 100% { opacity: 0; transform: scaleX(0.05); }
     }
   `;
 
@@ -447,21 +447,21 @@ export async function renderStatsCard({ config, data, palette }) {
   const css = `
     .drop-blk {
       opacity: 1;
-      animation: dropBlock 12s cubic-bezier(0.22, 1, 0.36, 1) infinite both;
+      animation: dropBlock 20s cubic-bezier(0.22, 1, 0.36, 1) infinite both;
     }
     @keyframes dropBlock {
-      0%, 2% { opacity: 0; transform: translateY(-16px); }
-      7%, 78% { opacity: 1; transform: translateY(0); }
-      85%, 100% { opacity: 0; transform: translateY(-8px); }
+      0%, 1% { opacity: 0; transform: translateY(-16px); }
+      4%, 86% { opacity: 1; transform: translateY(0); }
+      91%, 100% { opacity: 0; transform: translateY(-8px); }
     }
     .stat-num {
       opacity: 1;
-      animation: popNum 12s ease-out infinite both;
+      animation: popNum 20s ease-out infinite both;
     }
     @keyframes popNum {
-      0%, 4% { opacity: 0; transform: translateY(-6px); }
-      9%, 78% { opacity: 1; transform: translateY(0); }
-      85%, 100% { opacity: 0; }
+      0%, 2.5% { opacity: 0; transform: translateY(-6px); }
+      5.5%, 86% { opacity: 1; transform: translateY(0); }
+      91%, 100% { opacity: 0; }
     }
   `;
 
@@ -595,21 +595,21 @@ export async function renderLanguagesCard({ config, data, palette }) {
       opacity: 1;
       transform-box: fill-box;
       transform-origin: center;
-      animation: fillLang 12s cubic-bezier(0.22, 1, 0.36, 1) infinite both;
+      animation: fillLang 20s cubic-bezier(0.22, 1, 0.36, 1) infinite both;
     }
     @keyframes fillLang {
-      0%, 2% { opacity: 0; transform: scale(0.3); }
-      6%, 78% { opacity: 1; transform: scale(1); }
-      85%, 100% { opacity: 0; transform: scale(0.35); }
+      0%, 1% { opacity: 0; transform: scale(0.3); }
+      3.5%, 86% { opacity: 1; transform: scale(1); }
+      91%, 100% { opacity: 0; transform: scale(0.35); }
     }
     .lang-leg {
       opacity: 1;
-      animation: fadeLeg 12s ease-out infinite both;
+      animation: fadeLeg 20s ease-out infinite both;
     }
     @keyframes fadeLeg {
-      0%, 2% { opacity: 0; transform: translateX(8px); }
-      8%, 78% { opacity: 1; transform: translateX(0); }
-      85%, 100% { opacity: 0; }
+      0%, 1% { opacity: 0; transform: translateX(8px); }
+      5%, 86% { opacity: 1; transform: translateX(0); }
+      91%, 100% { opacity: 0; }
     }
   `;
 
@@ -751,12 +751,12 @@ export async function renderStreakCard({ config, data, palette }) {
       opacity: 1;
       transform-box: fill-box;
       transform-origin: center;
-      animation: streakGlow 13s cubic-bezier(0.22, 1, 0.36, 1) infinite both;
+      animation: streakGlow 20s cubic-bezier(0.22, 1, 0.36, 1) infinite both;
     }
     @keyframes streakGlow {
-      0%, 4% { opacity: 0; transform: scale(0.5); }
-      9%, 78% { opacity: 1; transform: scale(1); }
-      85%, 100% { opacity: 0; transform: scale(0.7); }
+      0%, 2.5% { opacity: 0; transform: scale(0.5); }
+      5.5%, 86% { opacity: 1; transform: scale(1); }
+      91%, 100% { opacity: 0; transform: scale(0.7); }
     }
   `;
 
@@ -810,12 +810,12 @@ export async function renderProjectsHeadingCard({ config, palette }) {
       opacity: 1;
       transform-box: fill-box;
       transform-origin: center;
-      animation: phPop 12s cubic-bezier(0.22, 1, 0.36, 1) infinite both;
+      animation: phPop 20s cubic-bezier(0.22, 1, 0.36, 1) infinite both;
     }
     @keyframes phPop {
-      0%, 2% { opacity: 0; transform: scale(0.35); }
-      7%, 78% { opacity: 1; transform: scale(1); }
-      85%, 100% { opacity: 0; transform: scale(0.35); }
+      0%, 1% { opacity: 0; transform: scale(0.35); }
+      4%, 86% { opacity: 1; transform: scale(1); }
+      91%, 100% { opacity: 0; transform: scale(0.35); }
     }
   `;
 
@@ -904,21 +904,21 @@ export async function renderProjectCard({ project, index, config, palette }) {
       opacity: 1;
       transform-box: fill-box;
       transform-origin: center;
-      animation: prPop 12s cubic-bezier(0.22, 1, 0.36, 1) infinite both;
+      animation: prPop 20s cubic-bezier(0.22, 1, 0.36, 1) infinite both;
     }
     @keyframes prPop {
-      0%, 2% { opacity: 0; transform: scale(0.35); }
-      7%, 78% { opacity: 1; transform: scale(1); }
-      85%, 100% { opacity: 0; transform: scale(0.35); }
+      0%, 1% { opacity: 0; transform: scale(0.35); }
+      4%, 86% { opacity: 1; transform: scale(1); }
+      91%, 100% { opacity: 0; transform: scale(0.35); }
     }
     .pr-tag {
       opacity: 1;
-      animation: prFade 12s ease-out infinite both;
+      animation: prFade 20s ease-out infinite both;
     }
     @keyframes prFade {
-      0%, 3% { opacity: 0; transform: translateY(4px); }
-      9%, 78% { opacity: 1; transform: translateY(0); }
-      85%, 100% { opacity: 0; }
+      0%, 2% { opacity: 0; transform: translateY(4px); }
+      5.5%, 86% { opacity: 1; transform: translateY(0); }
+      91%, 100% { opacity: 0; }
     }
   `;
 
@@ -972,12 +972,12 @@ export async function renderLinkCard({ link, index, palette }) {
       opacity: 1;
       transform-box: fill-box;
       transform-origin: center;
-      animation: lkPop 12s cubic-bezier(0.22, 1, 0.36, 1) infinite both;
+      animation: lkPop 20s cubic-bezier(0.22, 1, 0.36, 1) infinite both;
     }
     @keyframes lkPop {
-      0%, 2% { opacity: 0; transform: scale(0.35); }
-      7%, 78% { opacity: 1; transform: scale(1); }
-      85%, 100% { opacity: 0; transform: scale(0.35); }
+      0%, 1% { opacity: 0; transform: scale(0.35); }
+      4%, 86% { opacity: 1; transform: scale(1); }
+      91%, 100% { opacity: 0; transform: scale(0.35); }
     }
   `;
 
@@ -1036,32 +1036,32 @@ export async function renderFooterCard({ config, palette }) {
   const css = `
     .ft-cmd {
       opacity: 1;
-      animation: ftCmd 11s ease-out infinite both;
+      animation: ftCmd 20s ease-out infinite both;
     }
     @keyframes ftCmd {
       0% { opacity: 0; transform: translateX(-6px); }
-      4%, 82% { opacity: 1; transform: translateX(0); }
-      90%, 100% { opacity: 0; }
+      2.5%, 86% { opacity: 1; transform: translateX(0); }
+      92%, 100% { opacity: 0; }
     }
     .ft-sq {
       opacity: 1;
       transform-box: fill-box;
       transform-origin: center;
-      animation: ftFill 11s cubic-bezier(0.22, 1, 0.36, 1) infinite both;
+      animation: ftFill 20s cubic-bezier(0.22, 1, 0.36, 1) infinite both;
     }
     @keyframes ftFill {
-      0%, 3% { opacity: 0; transform: scale(0.3); }
-      7%, 82% { opacity: 1; transform: scale(1); }
-      90%, 100% { opacity: 0; transform: scale(0.4); }
+      0%, 2% { opacity: 0; transform: scale(0.3); }
+      4.5%, 86% { opacity: 1; transform: scale(1); }
+      92%, 100% { opacity: 0; transform: scale(0.4); }
     }
     .ft-done {
       opacity: 1;
-      animation: ftDone 11s ease-out infinite both;
+      animation: ftDone 20s ease-out infinite both;
     }
     @keyframes ftDone {
-      0%, 24% { opacity: 0; transform: translateX(-6px); }
-      28%, 82% { opacity: 1; transform: translateX(0); }
-      90%, 100% { opacity: 0; }
+      0%, 14% { opacity: 0; transform: translateX(-6px); }
+      16.5%, 86% { opacity: 1; transform: translateX(0); }
+      92%, 100% { opacity: 0; }
     }
   `;
 

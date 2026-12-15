@@ -16,7 +16,7 @@
     
     .drop-blk {
       opacity: 1;
-      animation: dropBlock 12s cubic-bezier(0.22, 1, 0.36, 1) infinite both;
+      animation: dropBlock 20s cubic-bezier(0.22, 1, 0.36, 1) infinite both;
     }
     @keyframes dropBlock {
       0%, 2% { opacity: 0; transform: translateY(-16px); }
@@ -25,7 +25,7 @@
     }
     .stat-num {
       opacity: 1;
-      animation: popNum 12s ease-out infinite both;
+      animation: popNum 20s ease-out infinite both;
     }
     @keyframes popNum {
       0%, 4% { opacity: 0; transform: translateY(-6px); }

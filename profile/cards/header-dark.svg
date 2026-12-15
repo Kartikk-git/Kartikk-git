@@ -18,34 +18,34 @@
       opacity: 1;
       transform-box: fill-box;
       transform-origin: center;
-      animation: popPortrait 12s cubic-bezier(0.22, 1, 0.36, 1) infinite both;
+      animation: popPortrait 20s cubic-bezier(0.22, 1, 0.36, 1) infinite both;
     }
     @keyframes popPortrait {
-      0%, 2% { opacity: 0; transform: scale(0.35); }
-      7%, 78% { opacity: 1; transform: scale(1); }
-      85%, 100% { opacity: 0; transform: scale(0.45); }
+      0%, 1% { opacity: 0; transform: scale(0.35); }
+      4%, 86% { opacity: 1; transform: scale(1); }
+      91%, 100% { opacity: 0; transform: scale(0.45); }
     }
     .n-lit {
       opacity: 1;
       transform-box: fill-box;
       transform-origin: center;
-      animation: lightName 12s cubic-bezier(0.22, 1, 0.36, 1) infinite both;
+      animation: lightName 20s cubic-bezier(0.22, 1, 0.36, 1) infinite both;
     }
     @keyframes lightName {
-      0%, 7% { opacity: 0; transform: scale(0.5); }
-      12%, 78% { opacity: 1; transform: scale(1); }
-      85%, 100% { opacity: 0; transform: scale(0.6); }
+      0%, 4% { opacity: 0; transform: scale(0.5); }
+      7%, 86% { opacity: 1; transform: scale(1); }
+      91%, 100% { opacity: 0; transform: scale(0.6); }
     }
     .n-sheen {
       opacity: 0;
-      animation: sweepLight 12s ease-in-out infinite both;
+      animation: sweepLight 20s ease-in-out infinite both;
     }
     @keyframes sweepLight {
-      0%, 23% { opacity: 0; }
-      27% { opacity: 0.65; }
-      33%, 52% { opacity: 0; }
-      56% { opacity: 0.45; }
-      62%, 100% { opacity: 0; }
+      0%, 15% { opacity: 0; }
+      18% { opacity: 0.65; }
+      22%, 48% { opacity: 0; }
+      51% { opacity: 0.45; }
+      55%, 100% { opacity: 0; }
     }
   
   ]]></style>

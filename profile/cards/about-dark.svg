@@ -15,21 +15,21 @@
   
     
     .branch-line {
-      animation: drawBranch 12s ease-in-out infinite both;
+      animation: drawBranch 20s ease-in-out infinite both;
     }
     @keyframes drawBranch {
-      0%, 2% { stroke-dashoffset: 144; opacity: 0.3; }
-      18%, 80% { stroke-dashoffset: 0; opacity: 1; }
-      88%, 100% { stroke-dashoffset: 144; opacity: 0.2; }
+      0%, 1% { stroke-dashoffset: 144; opacity: 0.3; }
+      11%, 86% { stroke-dashoffset: 0; opacity: 1; }
+      92%, 100% { stroke-dashoffset: 144; opacity: 0.2; }
     }
     .commit-row {
       opacity: 1;
-      animation: fadeCommit 12s cubic-bezier(0.22, 1, 0.36, 1) infinite both;
+      animation: fadeCommit 20s cubic-bezier(0.22, 1, 0.36, 1) infinite both;
     }
     @keyframes fadeCommit {
-      0%, 3% { opacity: 0; transform: translateX(-10px); }
-      10%, 76% { opacity: 1; transform: translateX(0); }
-      84%, 100% { opacity: 0; transform: translateX(-6px); }
+      0%, 2% { opacity: 0; transform: translateX(-10px); }
+      6%, 86% { opacity: 1; transform: translateX(0); }
+      92%, 100% { opacity: 0; transform: translateX(-6px); }
     }
   
   ]]></style>

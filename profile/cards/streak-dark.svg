@@ -18,7 +18,7 @@
       opacity: 1;
       transform-box: fill-box;
       transform-origin: center;
-      animation: streakGlow 13s cubic-bezier(0.22, 1, 0.36, 1) infinite both;
+      animation: streakGlow 20s cubic-bezier(0.22, 1, 0.36, 1) infinite both;
     }
     @keyframes streakGlow {
       0%, 4% { opacity: 0; transform: scale(0.5); }
